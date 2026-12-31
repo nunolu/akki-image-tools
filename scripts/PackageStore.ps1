@@ -9,8 +9,8 @@ $taskBuildOutput = Join-Path $taskOutput 'build'
 New-Item -ItemType Directory -Force -Path $taskOutput | Out-Null
 Push-Location $taskRoot
 try {
-    $env:DOTNET_CLI_HOME = Join-Path $taskRoot '.buildtools'
-    $env:NUGET_PACKAGES = Join-Path $taskRoot '.packages'
+    if (-not $env:DOTNET_CLI_HOME) { $env:DOTNET_CLI_HOME = Join-Path $taskRoot '.buildtools' }
+    if (-not $env:NUGET_PACKAGES) { $env:NUGET_PACKAGES = Join-Path $taskRoot '.packages' }
     $env:DOTNET_NOLOGO = '1'
     $env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'
     & (Join-Path $PSScriptRoot 'BuildExplorerCommand.cmd')

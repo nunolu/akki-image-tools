@@ -40,7 +40,7 @@ The portable `Akki-Image-Tools-win-Portable.zip` is available on the same releas
 
 ## Features
 
-The list below describes version 1.4.0; Microsoft Store availability depends on review and publication.
+Version 1.4.1 is a security maintenance update with refreshed image-processing dependencies and the bundled .NET runtime. The features below were introduced in version 1.4.0; Microsoft Store availability depends on review and publication.
 
 - Import multiple files or entire folders, optionally including subfolders.
 - Drag images or folders onto the window; pin it above other windows.
@@ -83,7 +83,7 @@ Batches process one file at a time. Cancellation takes effect between native enc
 Requirements:
 
 - Windows 11 x64.
-- .NET SDK **10.0.403** or a compatible later .NET 10 SDK (`global.json`).
+- .NET SDK **10.0.405** or a compatible later 10.0.4xx SDK (`global.json`).
 - Visual Studio 2026 with **WinUI application development**, including Windows SDK 10.0.26100.
 - PowerShell 7 and internet access for the first dependency restore.
 

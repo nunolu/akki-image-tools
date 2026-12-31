@@ -23,7 +23,7 @@ $taskSources | ForEach-Object -Parallel {
 } -ThrottleLimit 4
 Copy-Item -LiteralPath (Join-Path $taskRoot 'third-party\sources.json') -Destination $taskDestination
 Copy-Item -LiteralPath (Join-Path $taskRoot 'docs\dependencies.md') -Destination (Join-Path $taskDestination 'BUILDING-AND-LICENSES.md')
-Copy-Item -LiteralPath (Join-Path $taskRoot 'third-party\licenses\Magick.NET-15.0.0-NOTICE.txt') -Destination $taskDestination
+Copy-Item -LiteralPath (Join-Path $taskRoot 'third-party\licenses\Magick.NET-15.1.2-NOTICE.txt') -Destination $taskDestination
 $taskHashes = Get-ChildItem -LiteralPath $taskDestination -Filter '*.zip' -File | Sort-Object Name | ForEach-Object {
     "$((Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant())  $($_.Name)"
 }
