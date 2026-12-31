@@ -15,7 +15,7 @@ under the application's MIT licence. Full licence texts and notices are in
 - Magick.NET: Apache License 2.0. https://github.com/dlemstra/Magick.NET
 - ImageMagick and bundled codecs: ImageMagick licence, BSD/MIT/Apache/zlib-style
   licences, FreeType licence, and LGPL/MPL-covered components. The complete
-  Magick.NET 15.0.0 NOTICE is provided, including native component versions and
+  Magick.NET 15.1.2 NOTICE is provided, including native component versions and
   licence texts. No native library modifications are made by this application.
 - Velopack: MIT licence. https://github.com/velopack/velopack
 

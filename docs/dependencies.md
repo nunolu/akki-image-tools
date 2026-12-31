@@ -1,6 +1,6 @@
 # Dependency and licence audit
 
-Audited 2026-10-26 against the restored NuGet packages, their lock files and their
+Initially audited 2026-10-26; dependency versions and native notices refreshed for 1.4.1 against restored packages, their lock files and their
 included licence/NOTICE files. The full texts in `third-party/licenses` are the
 authoritative notices; this document is a navigational summary.
 
@@ -16,11 +16,11 @@ Third-party libraries are covered by their own terms, not the app's MIT licence.
 
 | Component | Version | Licence / distribution terms |
 | --- | --- | --- |
-| Magick.NET-Q16-x64 / Magick.NET.Core | 15.0.0 | Apache-2.0; full native NOTICE also applies |
-| Magick.Native | 2026.1010.1943 | Apache-2.0 wrapper plus ImageMagick and native dependencies |
-| ImageMagick | 7.1.2-33 | ImageMagick licence |
+| Magick.NET-Q16-x64 / Magick.NET.Core | 15.1.2 | Apache-2.0; full native NOTICE also applies |
+| Magick.Native | 2026.1207.1204 | Apache-2.0 wrapper plus ImageMagick and native dependencies |
+| ImageMagick | 7.1.2-37 | ImageMagick licence |
 | Windows App SDK / WinUI | 1.8.260921001 package | MIT upstream source; distributed NuGet runtime files also carry Microsoft Windows App SDK licence terms |
-| .NET runtime | 10.0.14 | MIT plus runtime third-party notices |
+| .NET runtime | 10.0.16 | MIT plus runtime third-party notices |
 | Velopack (direct-download edition only) | 1.2.161 | MIT |
 | WebView2 SDK loader (transitive) | 1.0.3179.45 | Included Microsoft BSD-style licence and NOTICE; no WebView is used by this app |
 | Windows SDK / BuildTools | 10.0.26100.4654 package | Microsoft SDK/tool terms; used for building, not licensed as original app code |
@@ -58,9 +58,9 @@ repositories, the source manifest, SHA-256 checksums and these instructions.
 
 The native revisions were resolved from:
 
-- Magick.NET 15.0.0's `src/Magick.Native/Magick.Native.version` → `2026.1010.1943`.
-- That Magick.Native tag's `src/ImageMagick/ImageMagick.commit` → `211e5b975a0019a88dcef5f84c1193f46738d815`.
-- That ImageMagick revision's dependency download script → `2026.10.09.2225`.
+- Magick.NET 15.1.2's `src/Magick.Native/Magick.Native.version` → `2026.1207.1204`.
+- That Magick.Native tag's `src/ImageMagick/ImageMagick.commit` → `7f2697b5372ddd9ee47a8ee9ddedfa996090b07f`.
+- That ImageMagick revision's dependency download script → `2026.12.05.2320`.
 - That Dependencies tag's `clone-dependencies.sh` → the individual source revisions.
 
 The sources include upstream patches and build definitions, rather than only
@@ -122,9 +122,9 @@ components remain under their own terms.
 
 ## Source references
 
-- [Magick.NET 15.0.0](https://github.com/dlemstra/Magick.NET/tree/15.0.0)
-- [Magick.Native 2026.1010.1943](https://github.com/dlemstra/Magick.Native/tree/2026.1010.1943)
-- [Pinned ImageMagick](https://github.com/ImageMagick/ImageMagick/tree/211e5b975a0019a88dcef5f84c1193f46738d815)
-- [Pinned dependency build scripts](https://github.com/ImageMagick/Dependencies/tree/2026.10.09.2225)
+- [Magick.NET 15.1.2](https://github.com/dlemstra/Magick.NET/tree/15.1.2)
+- [Magick.Native 2026.1207.1204](https://github.com/dlemstra/Magick.Native/tree/2026.1207.1204)
+- [Pinned ImageMagick](https://github.com/ImageMagick/ImageMagick/tree/7f2697b5372ddd9ee47a8ee9ddedfa996090b07f)
+- [Pinned dependency build scripts](https://github.com/ImageMagick/Dependencies/tree/2026.12.05.2320)
 - [Windows App SDK source licence](https://github.com/microsoft/WindowsAppSDK/blob/main/LICENSE)
 - [Velopack licence](https://github.com/velopack/velopack/blob/develop/LICENSE)

@@ -3,37 +3,37 @@
     "name": "Magick.NET",
     "owner": "dlemstra",
     "repository": "Magick.NET",
-    "revision": "79bb8700d7fe3a564f62926ab299fc2520cb2269"
+    "revision": "6ae4bd45160b9de0b6e16f7f7a30602ab452b817"
   },
   {
     "name": "Magick.Native",
     "owner": "dlemstra",
     "repository": "Magick.Native",
-    "revision": "4dcdad28530c14c8d35687fdeb1ecc8d39b01e30"
+    "revision": "98779fb8702a8e7d34bb9da1b9c511b9b5e97166"
   },
   {
     "name": "ImageMagick",
     "owner": "ImageMagick",
     "repository": "ImageMagick",
-    "revision": "211e5b975a0019a88dcef5f84c1193f46738d815"
+    "revision": "7f2697b5372ddd9ee47a8ee9ddedfa996090b07f"
   },
   {
     "name": "Dependencies",
     "owner": "ImageMagick",
     "repository": "Dependencies",
-    "revision": "f586cbad542b5d7f7927c7ebac376e497c869131"
+    "revision": "5f59e23e0040366394e38a568be219c561e8bacf"
   },
   {
     "name": "aom",
     "owner": "ImageMagick",
     "repository": "aom",
-    "revision": "689067b48df9548d25e37abaa618ebd4b6015c67"
+    "revision": "ba117e742558a0565672ab9fc675e78789070ba6"
   },
   {
     "name": "brotli",
     "owner": "ImageMagick",
     "repository": "brotli",
-    "revision": "6225e7a93b6bcc1f3e3b267e9523a8eaea49eb5e"
+    "revision": "62877063ab55b3494bdee9d1239156754aed6413"
   },
   {
     "name": "bzip2",
@@ -51,31 +51,31 @@
     "name": "exr",
     "owner": "ImageMagick",
     "repository": "exr",
-    "revision": "85a96b21d3cdcae99fbea6f32f62eba9ca4a9fdd"
+    "revision": "867a34b478227ff8d52aed47ee7dce933eb265d8"
   },
   {
     "name": "ffi",
     "owner": "ImageMagick",
     "repository": "ffi",
-    "revision": "91982d4ac97b179dd1fb878caef2ed2847bc38b6"
+    "revision": "662eeec64bf7ae658cee7a31f0b05d75c0b3c913"
   },
   {
     "name": "freetype",
     "owner": "ImageMagick",
     "repository": "freetype",
-    "revision": "6cf8b1a08bdec1d41246f51bcd12e5a62c9845e2"
+    "revision": "c872866d7b45c6926d82a636c3f9055472e6c334"
   },
   {
     "name": "glib",
     "owner": "ImageMagick",
     "repository": "glib",
-    "revision": "ea0118ca0d408473d320b21262a1cdc6ce3e5f40"
+    "revision": "a6e49289595163c1fad25af24f58e0fd6a05cc2c"
   },
   {
     "name": "heif",
     "owner": "ImageMagick",
     "repository": "heif",
-    "revision": "fb38f427d04f098c30b5c6ebda46be366841cc7b"
+    "revision": "498042a72e805c50e5e84b57e15327f3cfdf6a63"
   },
   {
     "name": "highway",
@@ -93,19 +93,19 @@
     "name": "jpeg-turbo",
     "owner": "ImageMagick",
     "repository": "jpeg-turbo",
-    "revision": "b91492930ceb23c0b5282e8b9fc21de54182d92e"
+    "revision": "9d19b46aaa956004d6792d8a4780b47199befd88"
   },
   {
     "name": "jpeg-xl",
     "owner": "ImageMagick",
     "repository": "jpeg-xl",
-    "revision": "8503118ff13ab8b11680296900da3361d6703dc1"
+    "revision": "d00b49945f904423b987220b2b2db3f9bb5af825"
   },
   {
     "name": "lcms",
     "owner": "ImageMagick",
     "repository": "lcms",
-    "revision": "d261ab6fda30fd7578a2ce7ace5c0b2c7d3fc0b8"
+    "revision": "bd5d9d288646a9c8ba2d9fba965bb53f331b67bf"
   },
   {
     "name": "lqr",
@@ -117,13 +117,13 @@
     "name": "openjpeg",
     "owner": "ImageMagick",
     "repository": "openjpeg",
-    "revision": "5a52e8e0690da686ddb6e98310e7bb5190a9a7c5"
+    "revision": "97ce1d10749b1a02d657eae491e80c572ca183b2"
   },
   {
     "name": "openjph",
     "owner": "ImageMagick",
     "repository": "openjph",
-    "revision": "c1a1ffc1e3f90eb9397407f1f545a47e01390aef"
+    "revision": "6aa992bce2f4fbaa16bde4e5976ff2dfd70c43c5"
   },
   {
     "name": "png",
@@ -135,7 +135,7 @@
     "name": "raw",
     "owner": "ImageMagick",
     "repository": "raw",
-    "revision": "9f7613ef48877180225b9377c87b0f3a65a2ca8e"
+    "revision": "71399d76efc3fa915bf3fb01ddede994b549a80a"
   },
   {
     "name": "tiff",
@@ -159,13 +159,13 @@
     "name": "zlib",
     "owner": "ImageMagick",
     "repository": "zlib",
-    "revision": "e42706934e4e7564d960031ae62ff29d918ee06d"
+    "revision": "7ac4b95dcd62251e3a7d9e5e7118e54bb8e77677"
   },
   {
     "name": "zstd",
     "owner": "ImageMagick",
     "repository": "zstd",
-    "revision": "4d5752ffeca8defb48ad744274f4f76b2866d71d"
+    "revision": "294aecc30cb5e97efd5736adc77d13927c7ef67e"
   },
   {
     "name": "cairo",
@@ -183,7 +183,7 @@
     "name": "fribidi",
     "owner": "ImageMagick",
     "repository": "fribidi",
-    "revision": "f62e4ce7160f0c9d70a6a448c83122c920370324"
+    "revision": "a51f6765d9bfafab1f7bd3f5f507ccf1eac6be6b"
   },
   {
     "name": "gdk-pixbuf",
@@ -195,19 +195,19 @@
     "name": "harfbuzz",
     "owner": "ImageMagick",
     "repository": "harfbuzz",
-    "revision": "fe24029d434c2797c18052f58f6bc7b5dcfee8d7"
+    "revision": "684e9ed7c0bb8f31b18721e6e974dad990b42c6c"
   },
   {
     "name": "lzma",
     "owner": "ImageMagick",
     "repository": "lzma",
-    "revision": "131e9a49425f51b8dd8710c57fbaa527baed3989"
+    "revision": "68bc9245a921422c7000be4d2fa8f1b949773efc"
   },
   {
     "name": "openh264",
     "owner": "ImageMagick",
     "repository": "openh264",
-    "revision": "5ed6416df5c4eb35e275f759792c9253c5f1f5f3"
+    "revision": "8f7d29ca929a6b66682c0a5889a62a68c0cfa486"
   },
   {
     "name": "pango",
@@ -231,36 +231,36 @@
     "name": "rsvg",
     "owner": "ImageMagick",
     "repository": "rsvg",
-    "revision": "7415a6765db7554ba6f0f1b3dcb0877f36ff581b"
+    "revision": "227ecf724e7b972efab84cf654aae23c981bc548"
   },
   {
     "name": "zip",
     "owner": "ImageMagick",
     "repository": "zip",
-    "revision": "745377bdab21cf5e5fc19d0bbfcde93030d3af5e"
+    "revision": "4fb2753af4c718080b62fbadda0e99fd9178ab6a"
   },
   {
     "name": "jpeg-turbo-12",
     "owner": "ImageMagick",
     "repository": "jpeg-turbo-12",
-    "revision": "9837071e8c0e5fba6daa03f31aba4416ff5eaf7c"
+    "revision": "e4c325c9f2ea22198174c14cfaec6982249f819d"
   },
   {
     "name": "jpeg-turbo-16",
     "owner": "ImageMagick",
     "repository": "jpeg-turbo-16",
-    "revision": "d16d0839d655478b4d517ebe2aeabfecce8192d9"
+    "revision": "1048733eff5403a3a3610155b457ec54a548a1af"
   },
   {
     "name": "fontconfig",
     "owner": "ImageMagick",
     "repository": "fontconfig",
-    "revision": "943048d94dfa3d7d4a213f36f9ef7af988397cd4"
+    "revision": "3625ade71143eab617de9fb595ab5c8452684cc1"
   },
   {
     "name": "Configure",
     "owner": "ImageMagick",
     "repository": "Configure",
-    "revision": "2026.09.21.1729"
+    "revision": "2026.12.06.1514"
   }
 ]

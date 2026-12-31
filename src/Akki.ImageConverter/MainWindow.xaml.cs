@@ -1161,12 +1161,12 @@ public sealed partial class MainWindow : Window
 
     private static string LicenceTitle(string name) => name switch
     {
-        "Magick.NET-15.0.0-NOTICE" => "Magick.NET and image codecs — full notices",
+        "Magick.NET-15.1.2-NOTICE" => "Magick.NET and image codecs — full notices",
         "Magick.NET-Apache-2.0" => "Magick.NET — Apache License 2.0",
         "Velopack-MIT" => "Velopack — MIT licence",
         "WindowsAppSDK-MIT" => "Windows App SDK — upstream MIT licence",
-        "dotnet-runtime-10.0.14-LICENSE" => ".NET runtime — licence",
-        "dotnet-runtime-10.0.14-NOTICES" => ".NET runtime — third-party notices",
+        "dotnet-runtime-10.0.16-LICENSE" => ".NET runtime — licence",
+        "dotnet-runtime-10.0.16-NOTICES" => ".NET runtime — third-party notices",
         _ => name.Replace('_', ' ')
     };
 
